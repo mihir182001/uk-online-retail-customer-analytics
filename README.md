@@ -8,6 +8,10 @@ This project analyses the Online Retail II dataset, containing over one million 
 
 The objective is to transform raw transactional data into meaningful business insights, identify high-value customers, understand purchasing patterns and evaluate customer retention.
 
+## Customer Analytics Dashboard
+
+[View the Complete Customer Analytics Dashboard (PDF)](images/dashboard-preview/customer_analytics_dashboard.pdf)
+
 ## Technologies Used
 
 - **Python:** Pandas, NumPy, Matplotlib, Seaborn
